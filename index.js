@@ -373,7 +373,11 @@ function showBanner() {
     console.log(chalk.cyan.bold(`
 ╔══════════════════════════════════════════════╗
 ║            🤖 AI Agent CLI v2.0             ║
+<<<<<<< HEAD
 ║     Powered by Google Gemini 2.5 Flash      ║
+=======
+║     Powered by Google Gemini 2.0 Flash      ║
+>>>>>>> b355b3f9653335f0fc8eee3e034c8197e1b509bf
 ╚══════════════════════════════════════════════╝`));
     console.log(chalk.gray(`
   Commands:

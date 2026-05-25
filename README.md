@@ -4,7 +4,7 @@
 
 **A terminal-native AI agent that thinks, plans, and acts.**
 
-Give it a natural-language instruction. Watch it reason through the task step-by-step — running commands, reading and writing files, and opening results right in your browser.
+Give it a natural-language instruction. Watch it reason through the task step-by-step, running commands, reading and writing files, and opening results right in your browser.
 
 [![Node.js](https://img.shields.io/badge/Node.js-%3E%3D18-339933?style=flat-square&logo=node.js&logoColor=white)](https://nodejs.org)
 [![Gemini](https://img.shields.io/badge/Gemini-2.5%20Flash-4285F4?style=flat-square&logo=google&logoColor=white)](https://aistudio.google.com)
